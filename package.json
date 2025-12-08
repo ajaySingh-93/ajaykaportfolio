@@ -1,0 +1,18 @@
+{
+  "name": "expert-stacker-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix Expert-Stacker run dev",
+    "dev:client": "npm --prefix Expert-Stacker run dev:client",
+    "build": "npm --prefix Expert-Stacker run build",
+    "start": "npm --prefix Expert-Stacker run start",
+    "check": "npm --prefix Expert-Stacker run check"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0"
+  }
+}
